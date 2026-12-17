@@ -1,0 +1,13 @@
+# Starzip
+
+> Starzip puts real local shops on one map, on BNB Chain. DIBS is the shop map inside the Starzip app.
+
+## Key pages
+- [DIBS map](https://app.starzip.io/store-map): find cafes, restaurants and local shops by city
+- [Docs](https://docs.starzip.io): how Starzip works
+- [Blog](https://blog.starzip.io): updates
+
+## Notes
+- If a shop is still unclaimed, the first buy opens its token. A shop stays unclaimed until the real owner verifies.
+- The owner side isn't live yet.
+- Tokens trade in USDT and prices move, so you can lose your principal. Not available in restricted regions listed in the terms.

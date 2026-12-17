@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starzip · DIBS shop map</title>
+<meta name="description" content="Starzip puts real local shops on one map, on BNB Chain. DIBS is the shop map inside the Starzip app.">
+<link rel="canonical" href="https://starzip.io">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Starzip · DIBS shop map">
+<meta property="og:description" content="Starzip puts real local shops on one map, on BNB Chain. DIBS is the shop map inside the Starzip app.">
+<meta property="og:url" content="https://starzip.io">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@starzip_io">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://starzip.io/#org",
+      "name": "Starzip",
+      "url": "https://starzip.io",
+      "description": "Starzip puts real local shops on one map, on BNB Chain. DIBS is the shop map inside the Starzip app.",
+      "sameAs": [
+        "https://x.com/starzip_io",
+        "https://t.me/starzip_dibs",
+        "https://dappbay.bnbchain.org/detail/starzip"
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "DIBS",
+      "url": "https://app.starzip.io",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web",
+      "description": "DIBS is the shop map inside the Starzip app. It shows real local shops city by city.",
+      "publisher": { "@id": "https://starzip.io/#org" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "What is Starzip?", "acceptedAnswer": { "@type": "Answer", "text": "Starzip puts real local shops on one map, on BNB Chain. DIBS is the shop map inside the Starzip app." } },
+        { "@type": "Question", "name": "What is DIBS?", "acceptedAnswer": { "@type": "Answer", "text": "DIBS is the shop map inside the Starzip app. It shows real local shops city by city." } },
+        { "@type": "Question", "name": "What does unclaimed mean?", "acceptedAnswer": { "@type": "Answer", "text": "An unclaimed shop is on the map, but its real owner hasn't verified it yet." } },
+        { "@type": "Question", "name": "What happens when I call dibs on a shop?", "acceptedAnswer": { "@type": "Answer", "text": "If the shop is still unclaimed, your first buy opens its token." } },
+        { "@type": "Question", "name": "Is the owner side live?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet. Owners can't verify their shops on Starzip yet." } },
+        { "@type": "Question", "name": "Which chain and currency does Starzip use?", "acceptedAnswer": { "@type": "Answer", "text": "Tokens trade in USDT on BNB Chain." } }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --brand: #0065FF;
+    --text: #191A1B;
+    --text-2: #3A3D44;
+    --muted: #62666D;
+    --line: #E6E6E6;
+    --soft: #F7F8F8;
+    --bg: #FFFFFF;
+    --radius-card: 8px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --text: #F7F8F8; --text-2: #D5D7DB; --muted: #A0A4AB; --line: #2A2D33; --soft: #16181C; --bg: #0E0F12; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: "Geist", system-ui, sans-serif; font-size: 17px; line-height: 1.6; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 16px 72px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-family: "Poppins", sans-serif; font-weight: 700; font-size: 18px; color: var(--text); }
+  .pin { width: 18px; height: 24px; }
+  h1 { font-family: "Poppins", sans-serif; font-weight: 700; font-size: clamp(32px, 6vw, 48px); line-height: 1.15; margin: 32px 0 20px; }
+  h2 { font-family: "Poppins", sans-serif; font-weight: 600; font-size: 22px; margin: 48px 0 12px; }
+  p { margin: 0 0 14px; color: var(--text-2); }
+  .lead { font-size: 19px; color: var(--text); }
+  ol { padding-left: 22px; color: var(--text-2); }
+  ol li { margin-bottom: 8px; }
+  dl { margin: 0; border-top: 1px solid var(--line); }
+  dt { font-weight: 600; padding-top: 16px; }
+  dd { margin: 4px 0 0; padding-bottom: 16px; border-bottom: 1px solid var(--line); color: var(--text-2); }
+  ul.links { list-style: none; padding: 0; margin: 0; }
+  ul.links li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  a { color: var(--brand); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .cta { display: inline-block; margin-top: 8px; background: var(--brand); color: #fff; padding: 12px 20px; border-radius: var(--radius-card); font-weight: 600; }
+  .cta:hover { text-decoration: none; filter: brightness(.95); }
+  footer { margin-top: 56px; padding: 16px; background: var(--soft); border-radius: var(--radius-card); font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">
+    <svg class="pin" viewBox="0 0 24 32" aria-hidden="true"><path d="M12 0C5.4 0 0 5.2 0 11.7 0 20.5 12 32 12 32s12-11.5 12-20.3C24 5.2 18.6 0 12 0z" fill="#0065FF"/><circle cx="12" cy="11.5" r="4.6" fill="#fff"/></svg>
+    Starzip
+  </div>
+
+  <h1>Every local shop, on one map.</h1>
+  <p class="lead">Starzip puts real local shops on one map, on BNB Chain. DIBS is the shop map inside the Starzip app.</p>
+  <p>Open the DIBS map, find a cafe, a bakery or a corner shop you know, and see whether it's still unclaimed.</p>
+  <a class="cta" href="https://app.starzip.io">Open the app: app.starzip.io</a>
+
+  <h2>How it works</h2>
+  <ol>
+    <li>Find a shop on the DIBS map, by city or by name.</li>
+    <li>If the shop is still unclaimed, your first buy opens its token.</li>
+    <li>The shop stays unclaimed until the real owner verifies.</li>
+  </ol>
+
+  <h2>FAQ</h2>
+  <dl>
+    <dt>What is Starzip?</dt>
+    <dd>Starzip puts real local shops on one map, on BNB Chain. DIBS is the shop map inside the Starzip app.</dd>
+    <dt>What is DIBS?</dt>
+    <dd>DIBS is the shop map inside the Starzip app. It shows real local shops city by city.</dd>
+    <dt>What does unclaimed mean?</dt>
+    <dd>An unclaimed shop is on the map, but its real owner hasn't verified it yet.</dd>
+    <dt>What happens when I call dibs on a shop?</dt>
+    <dd>If the shop is still unclaimed, your first buy opens its token.</dd>
+    <dt>Is the owner side live?</dt>
+    <dd>Not yet. Owners can't verify their shops on Starzip yet.</dd>
+    <dt>Which chain and currency does Starzip use?</dt>
+    <dd>Tokens trade in USDT on BNB Chain.</dd>
+  </dl>
+
+  <h2>Links</h2>
+  <ul class="links">
+    <li><a href="https://app.starzip.io">Open the app: app.starzip.io</a></li>
+    <li><a href="https://x.com/starzip_io">Follow on X: x.com/starzip_io</a></li>
+    <li><a href="https://t.me/starzip_dibs">Telegram: t.me/starzip_dibs</a></li>
+    <li><a href="https://dappbay.bnbchain.org/detail/starzip">Listed on DappBay: dappbay.bnbchain.org/detail/starzip</a></li>
+  </ul>
+
+  <footer>Holders have no claim on the shop or its sales. Tokens trade in USDT and prices move, so you can lose your principal. Not available in restricted regions listed in our terms.</footer>
+</main>
+</body>
+</html>
